@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RAMONES · Infografía</title>
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+:root{--k:#0a0a0a;--w:#f5f5f0;--f:#ff1f7a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--k);color:var(--w);font-family:'Special Elite','Courier New',monospace;overflow-x:hidden}
+.h{font-family:'Rubik Mono One',Impact,sans-serif;text-transform:uppercase;line-height:.95}
+header{text-align:center;padding:56px 16px 40px;border-bottom:6px solid var(--f)}
+header h1{font-size:clamp(48px,14vw,140px);margin:0;letter-spacing:-2px}
+header h1 span{color:var(--f)}
+header p{font-size:clamp(14px,3vw,20px);margin:14px 0 0;opacity:.8}
+.cheer{display:inline-block;background:var(--f);color:var(--k);padding:6px 14px;margin-top:20px;transform:rotate(-2deg);font-family:'Rubik Mono One',Impact,sans-serif;font-size:clamp(12px,3vw,18px)}
+section{max-width:1000px;margin:0 auto;padding:44px 16px}
+h2{font-size:clamp(22px,5vw,38px);margin:0 0 22px}
+h2 em{font-style:normal;color:var(--f)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.card{border:3px solid var(--w);padding:18px;background:var(--k);cursor:pointer;transition:.15s;position:relative;min-height:170px}
+.card:hover,.card.on{background:var(--f);color:var(--k);border-color:var(--f);transform:rotate(-1deg) scale(1.02)}
+.card .n{font-family:'Rubik Mono One',Impact,sans-serif;font-size:clamp(36px,8vw,54px);color:var(--f)}
+.card:hover .n,.card.on .n{color:var(--k)}
+.card .l{font-size:14px;margin-top:6px}
+.card .x{display:none;font-size:13px;margin-top:10px;border-top:2px dashed var(--k);padding-top:8px}
+.card.on .x{display:block}
+.line{position:relative;margin:30px 0 10px;padding:30px 0 0}
+.line:before{content:"";position:absolute;left:0;right:0;top:44px;height:4px;background:var(--w)}
+.dots{display:flex;justify-content:space-between;position:relative;overflow-x:auto;gap:10px;padding-bottom:12px}
+.dot{flex:0 0 auto;text-align:center;cursor:pointer;min-width:70px}
+.dot i{display:block;width:30px;height:30px;margin:0 auto 8px;background:var(--k);border:4px solid var(--w);transform:rotate(45deg);transition:.15s}
+.dot:hover i,.dot.on i{background:var(--f);border-color:var(--f)}
+.dot b{font-family:'Rubik Mono One',Impact,sans-serif;font-size:13px}
+.dot small{display:block;font-size:11px;opacity:.8;max-width:90px;margin:2px auto 0}
+#albinfo{border:3px solid var(--f);padding:16px;margin-top:14px;min-height:70px}
+textarea{width:100%;height:170px;background:#161616;color:var(--w);border:3px solid var(--w);padding:12px;font-family:inherit;font-size:14px;resize:vertical}
+textarea:focus{outline:none;border-color:var(--f)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+button,input[type=text]{font-family:'Rubik Mono One',Impact,sans-serif;font-size:13px;padding:10px 16px;border:3px solid var(--w);background:var(--k);color:var(--w);text-transform:uppercase;cursor:pointer}
+input[type=text]{font-family:'Special Elite',monospace;text-transform:none;width:150px;cursor:text}
+button.p{background:var(--f);border-color:var(--f);color:var(--k)}
+button:hover{background:var(--w);color:var(--k)}button.p:hover{background:var(--w)}
+label{font-size:14px;cursor:pointer}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+.stat{border:3px solid var(--w);padding:12px;text-align:center}
+.stat b{display:block;font-family:'Rubik Mono One',Impact,sans-serif;font-size:clamp(22px,5vw,34px);color:var(--f);word-break:break-all}
+.stat span{font-size:12px}
+.bar{display:flex;align-items:center;gap:10px;margin:6px 0;font-size:14px}
+.bar .t{width:min(110px,26%);text-align:right;flex:0 0 auto;overflow:hidden;text-overflow:ellipsis}
+.bar .b{height:22px;background:var(--f);min-width:2px;transition:width .6s;position:relative}
+.bar:first-child .b{background:var(--w)}
+.bar .c{font-family:'Rubik Mono One',Impact,sans-serif;font-size:12px}
+.hint{opacity:.7;font-size:13px}
+footer{text-align:center;padding:30px 16px 50px;border-top:6px solid var(--f);font-size:13px;opacity:.9}
+</style>
+</head>
+<body>
+<header>
+  <h1 class="h">RAMO<span>N</span>ES</h1>
+  <p>Forest Hills, Queens · 1974 → 1996 · el ruido más rápido de Nueva York</p>
+  <div class="cheer">¡HEY! ¡HO! ¡LET’S GO!</div>
+</header>
+
+<section>
+  <h2 class="h">Datos <em>de la banda</em></h2>
+  <p class="hint">Tocá las tarjetas para ver el detalle.</p>
+  <div class="grid" id="cards"></div>
+</section>
+
+<section>
+  <h2 class="h">Discografía <em>de estudio</em></h2>
+  <div class="line"><div class="dots" id="dots"></div></div>
+  <div id="albinfo">Elegí un álbum en la línea de tiempo.</div>
+</section>
+
+<section>
+  <h2 class="h">Laboratorio <em>de letras</em></h2>
+  <p>Pegá acá las letras que quieras analizar (una canción o todo el repertorio) y la infografía calcula los datos curiosos al instante.</p>
+  <textarea id="txt" placeholder="Pegá las letras acá…"></textarea>
+  <div class="row">
+    <button class="p" id="go">Analizar</button>
+    <label><input type="checkbox" id="stop" checked> ignorar palabras comunes (the, and, I…)</label>
+    <input type="text" id="q" placeholder="buscar palabra (ej: baby)" value="baby">
+  </div>
+  <div class="stats" id="stats"></div>
+  <div id="bars"></div>
+</section>
+
+<footer>Infografía fan-made · Joey, Johnny, Dee Dee, Tommy y compañía · Gabba gabba hey</footer>
+
+<script>
+const facts=[
+ {n:"1974",l:"Año de formación",x:"Nacen en Forest Hills, Queens. Todos adoptan el apellido “Ramone” como seudónimo."},
+ {n:"14",l:"Álbumes de estudio",x:"Entre 1976 y 1995, con un sonido que casi no cambió y que cambió la historia."},
+ {n:"2.263",l:"Conciertos en vivo",x:"Cifra oficial de shows de la banda, sin parar de girar durante 22 años."},
+ {n:"~2 min",l:"Duración típica de una canción",x:"Canciones cortas, directas, sin solos largos: el manual del punk rock."},
+ {n:"3",l:"Acordes (casi siempre)",x:"Una filosofía: lo esencial, a toda velocidad, con el contrapunto pop de los grupos vocales de los 60."},
+ {n:"2002",l:"Rock and Roll Hall of Fame",x:"Fueron incluidos en su primer año de elegibilidad."},
+ {n:"1976",l:"Álbum debut, “Ramones”",x:"Duraba menos de media hora y abrió la puerta al punk en Nueva York y Londres."},
+ {n:"4",l:"Integrantes originales",x:"Joey (voz), Johnny (guitarra), Dee Dee (bajo) y Tommy (batería)."}
+];
+const cards=document.getElementById('cards');
+facts.forEach(f=>{const d=document.createElement('div');d.className='card';
+ d.innerHTML=`<div class="n">${f.n}</div><div class="l">${f.l}</div><div class="x">${f.x}</div>`;
+ d.onclick=()=>d.classList.toggle('on');cards.appendChild(d)});
+
+const albums=[
+ ["1976","Ramones","El debut. Crudo, veloz y minimalista."],
+ ["1977","Leave Home","Segundo disco, publicado el mismo año que el siguiente."],
+ ["1977","Rocket to Russia","Considerado por muchos fans su obra cumbre."],
+ ["1978","Road to Ruin","Aparece algo más de variedad en los arreglos."],
+ ["1980","End of the Century","Producido por Phil Spector."],
+ ["1981","Pleasant Dreams","Sonido más pulido y pop."],
+ ["1983","Subterranean Jungle","Vuelta a una energía más guitarrera."],
+ ["1984","Too Tough to Die","Regreso a la dureza de los primeros años."],
+ ["1986","Animal Boy","Más oscuro y político."],
+ ["1987","Halfway to Sanity","Producción más limpia."],
+ ["1989","Brain Drain","Cierra una década intensa."],
+ ["1992","Mondo Bizarro","Primer disco tras una pausa de tres años."],
+ ["1993","Acid Eaters","Un disco entero de versiones de sus ídolos."],
+ ["1995","¡Adiós Amigos!","El último álbum de estudio."]
+];
+const dots=document.getElementById('dots'),info=document.getElementById('albinfo');
+albums.forEach((a,i)=>{const d=document.createElement('div');d.className='dot';
+ d.innerHTML=`<i></i><b>${a[0]}</b><small>${a[1]}</small>`;
+ d.onclick=()=>{document.querySelectorAll('.dot').forEach(x=>x.classList.remove('on'));d.classList.add('on');
+  info.innerHTML=`<span class="h" style="color:var(--f);font-size:20px">${a[1]}</span><br>${a[2]}`};
+ dots.appendChild(d)});
+
+const STOP=new Set("the a an and or but of to in on at for with is it i you me my we he she they them this that was are be been am im its dont not no so if as by from up out do your all just oh got get can have has had will".split(" "));
+function run(){
+ const raw=document.getElementById('txt').value.toLowerCase();
+ const words=(raw.match(/[a-záéíóúñü']+/g)||[]).map(w=>w.replace(/^'+|'+$/g,'')).filter(Boolean);
+ const stats=document.getElementById('stats'),bars=document.getElementById('bars');
+ if(!words.length){stats.innerHTML='';bars.innerHTML='<p class="hint">Pegá texto y tocá Analizar.</p>';return}
+ const ig=document.getElementById('stop').checked;
+ const freq={};words.forEach(w=>{if(ig&&(STOP.has(w)||w.length<2))return;freq[w]=(freq[w]||0)+1});
+ const top=Object.entries(freq).sort((a,b)=>b[1]-a[1]).slice(0,12);
+ const q=document.getElementById('q').value.trim().toLowerCase();
+ const qc=q?words.filter(w=>w===q).length:0;
+ const uniq=new Set(words).size;
+ const lines=document.getElementById('txt').value.split(/\n/).filter(l=>l.trim()).length;
+ stats.innerHTML=`
+  <div class="stat"><b>${top[0]?top[0][0].toUpperCase():'—'}</b><span>palabra más usada${top[0]?' ('+top[0][1]+' veces)':''}</span></div>
+  <div class="stat"><b>${qc}</b><span>veces “${q||'…'}”</span></div>
+  <div class="stat"><b>${words.length}</b><span>palabras totales</span></div>
+  <div class="stat"><b>${uniq}</b><span>palabras distintas (${(uniq/words.length*100).toFixed(0)}%)</span></div>
+  <div class="stat"><b>${lines}</b><span>líneas</span></div>`;
+ const max=top[0]?top[0][1]:1;
+ bars.innerHTML=top.map(([w,c])=>`<div class="bar"><span class="t">${w}</span><div class="b" style="width:0" data-w="${c/max*100}%"></div><span class="c">${c}</span></div>`).join('');
+ requestAnimationFrame(()=>requestAnimationFrame(()=>bars.querySelectorAll('.b').forEach(b=>b.style.width='calc('+b.dataset.w+' * .7)')));
+}
+document.getElementById('go').onclick=run;
+document.getElementById('stop').onchange=run;
+document.getElementById('q').oninput=run;
+run();
+</script>
+</body>
+</html>
